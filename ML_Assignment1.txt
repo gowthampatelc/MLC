@@ -1,0 +1,33 @@
+1. Handwriting Recognition
+
+Task : Recognizing and classifying handwritten digits 0-9 from digital images.
+Experience : A training dataset of thousands of labeled images of handwritten digits (such as the MNIST dataset) along with their corresponding ground-truth numerical labels (0–9).
+Performance : The percentage of handwritten digit images correctly classified on an unseen test dataset.
+
+
+2. Spam mail or not
+
+Task : Classifying incoming emails as either Spam or Not Spam.
+Experience : A historical database of emails that have already been labeled by users or administrators as either "spam" or "not spam" (including features like sender address, subject line, body text, and metadata).
+Performance : The percentage of emails correctly classified on new, unseen emails—often evaluated alongside Precision (minimizing legitimate emails falsely flagged as spam) and Recall (catching actual spam emails).   
+
+
+3. Product Recommendation
+
+Task : Recommending relevant products (such as blush, highlighter, or face primer) to a user browsing or searching on an e-commerce store.
+Experience : Historical user interaction data—such as past purchases, search queries, product clicks, cart additions, ratings, and browsing patterns of similar shoppers.
+Performance : The Click-Through Rate (CTR) on recommended items, conversion/purchase rate ("Add to bag" or completed checkout), or overall revenue generated from recommendations. 
+
+
+4. Medical Image Diagnosis
+
+Task : Classifying brain CT scan images to diagnose whether a stroke is ischemic or hemorrhagic (or normal).
+Experience : A historical dataset of labeled brain CT scans that have been reviewed and annotated by radiologists/medical specialists with confirmed ground-truth diagnoses.
+Performance : Diagnostic accuracy on unseen patient CT scans, alongside clinical safety metrics such as Sensitivity (Recall) (minimizing missed strokes/false negatives) and Specificity (minimizing false positives).
+
+
+5. House price
+
+Task : Predicting the continuous market sale price of a house based on its attributes.
+Experience : A historical real estate dataset containing past house sales, paired with property features (such as square footage, number of bedrooms/bathrooms, location, age of the house, and lot size) and their actual recorded sale prices.
+Performance : The prediction error between the model's estimated prices and actual sale prices on unseen properties—typically measured using regression metrics such as Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), or the $R^2$ score. 
